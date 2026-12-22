@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+@import "tailwindcss";
+
+* {
+    font-family: "Vazirmatn", sans-serif;
+}
+
+html {
+    direction: rtl;
+}
+
+body {
+    direction: rtl;
+    text-align: right;
+    margin: 0;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+@theme {
+    --color-primary: #4debb8;
+    --color-primary-dull: #28edae;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    scrollbar-width: none;
+}
